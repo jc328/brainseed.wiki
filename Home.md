@@ -6,5 +6,5 @@ Web App created utilizing a React frontend and Flask Server.  Brainseed allows a
 
 * [Routes](https://github.com/jc328/brainseed/wiki/Routes)
 * MVP Features
-* Database Schema
+* [Database Schema](https://github.com/jc328/brainseed/wiki/Database-Schema)
 

@@ -1,4 +1,4 @@
-***
+
 # Feature List
 
 1. Login Authentication, encrypted session data, user account creation
